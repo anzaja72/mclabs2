@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+
+  /* Accent blue (buttons, links) */
+  --color-brand-accent: #0F9FD6;
+  --color-brand-accent-hover: #0A7DAB;
+  
+  /* Logo blue */
+  --color-brand-logo: #29ABE2;
+  
+  /* Soft blue background (chips, badges) */
+  --color-brand-bg-soft: #E9F6FC;
+  
+  /* Background / surface */
+  --color-brand-bg: #FFFFFF;
+  --color-brand-surface: #F6F8F9;
+  
+  /* Text */
+  --color-brand-text-main: #0B0D10;
+  --color-brand-text-sec: #565D66;
+  
+  /* Borders */
+  --color-brand-border: #E9EBEE;
+  
+  /* Success / Error */
+  --color-brand-success: #16803C;
+  --color-brand-error: #B91C1C;
+
+  /* Redefining standard Tailwind colors to blend perfectly with our brand palette */
+  --color-indigo-50: #E9F6FC;
+  --color-indigo-100: #E9F6FC;
+  --color-indigo-200: #E9F6FC;
+  --color-indigo-500: #29ABE2;
+  --color-indigo-600: #0F9FD6;
+  --color-indigo-700: #0A7DAB;
+  --color-indigo-800: #0A7DAB;
+  --color-indigo-900: #0B0D10;
+  --color-indigo-950: #0B0D10;
+  
+  --color-slate-50: #F6F8F9;
+  --color-slate-100: #E9EBEE;
+  --color-slate-200: #E9EBEE;
+  --color-slate-400: #565D66;
+  --color-slate-500: #565D66;
+  --color-slate-600: #565D66;
+  --color-slate-700: #565D66;
+  --color-slate-800: #0B0D10;
+  --color-slate-900: #0B0D10;
+  --color-slate-950: #0B0D10;
+
+  --color-emerald-50: #E9F6FC;
+  --color-emerald-100: #E9F6FC;
+  --color-emerald-200: #E9F6FC;
+  --color-emerald-500: #29ABE2;
+  --color-emerald-600: #0F9FD6;
+  --color-emerald-700: #0A7DAB;
+  --color-emerald-800: #0A7DAB;
+  --color-emerald-900: #0B0D10;
+  --color-emerald-950: #0B0D10;
+}
+
+/* Base Headings Typography & Palette Setup */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #FFFFFF;
+  color: #0B0D10;
+}

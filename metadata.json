@@ -1,0 +1,6 @@
+{
+  "name": "MC Labs",
+  "description": "Landing page for MC Labs, an AI-powered automation platform for Colombian accountants and SMEs, featuring bank conciliation, DIAN tax audit, invoice extraction, and Tributar-IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
