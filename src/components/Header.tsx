@@ -11,7 +11,8 @@ export default function Header({ onNavigateToSection }: HeaderProps) {
   const navItems = [
     { label: "Funcionalidades", id: "funcionalidades" },
     { label: "¿Cómo Funciona?", id: "como-funciona" },
-    { label: "Precios y Oferta", id: "precios" },
+    { label: "Precios", id: "precios" },
+    { label: "El Desarrollador", id: "desarrollador" },
     { label: "Preguntas Frecuentes", id: "faq" },
   ];
 
@@ -30,15 +31,10 @@ export default function Header({ onNavigateToSection }: HeaderProps) {
               className="h-10 w-10 object-contain" 
               referrerPolicy="no-referrer"
               onError={(e) => {
-                // If direct PNG fails, try the page PNG extension or show custom SVG
                 const img = e.currentTarget;
-                if (!img.src.includes("imgur.com/05fG7u7.png")) {
-                  img.src = "https://imgur.com/05fG7u7.png";
-                } else {
-                  img.style.display = "none";
-                  const svg = img.nextElementSibling as HTMLElement;
-                  if (svg) svg.style.display = "block";
-                }
+                img.style.display = "none";
+                const svg = img.nextElementSibling as HTMLElement;
+                if (svg) svg.style.display = "block";
               }}
             />
             <svg viewBox="0 0 40 40" className="h-10 w-10 shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg" style={{ display: "none" }}>

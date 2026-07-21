@@ -18,30 +18,25 @@ export default function Footer({ onNavigateToSection }: FooterProps) {
               className="flex cursor-pointer items-center gap-2.5"
               onClick={() => onNavigateToSection("hero")}
             >
-              <div className="relative h-9 w-9 flex items-center justify-center shrink-0">
+              <div className="relative h-9 w-9 flex items-center justify-center shrink-0 bg-white rounded-lg p-0.5">
                 <img 
                   src="https://i.imgur.com/05fG7u7.png" 
                   alt="MC Labs Logo" 
-                  className="h-9 w-9 object-contain brightness-0 invert" 
+                  className="h-full w-full object-contain" 
                   referrerPolicy="no-referrer"
                   onError={(e) => {
-                    // Fallback try page PNG or fallback SVG
                     const img = e.currentTarget;
-                    if (!img.src.includes("imgur.com/05fG7u7.png")) {
-                      img.src = "https://imgur.com/05fG7u7.png";
-                    } else {
-                      img.style.display = "none";
-                      const svg = img.nextElementSibling as HTMLElement;
-                      if (svg) svg.style.display = "block";
-                    }
+                    img.style.display = "none";
+                    const svg = img.nextElementSibling as HTMLElement;
+                    if (svg) svg.style.display = "block";
                   }}
                 />
-                <svg viewBox="0 0 40 40" className="h-9 w-9 shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg" style={{ display: "none" }}>
+                <svg viewBox="0 0 40 40" className="h-full w-full shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg" style={{ display: "none" }}>
                   {/* Arcs (Azul del logo #29ABE2) */}
                   <path d="M6 20C6 12.268 12.268 6 20 6C27.732 6 34 12.268 34 20" stroke="#29ABE2" strokeWidth="3.5" strokeLinecap="round" />
                   <path d="M11 20C11 15.0294 15.0294 11 20 11C24.9706 11 29 15.0294 29 20" stroke="#29ABE2" strokeWidth="2" strokeLinecap="round" strokeDasharray="2 2" />
-                  {/* Isotype inside (Blanco #FFFFFF for visibility on dark footer background) */}
-                  <path d="M15 25V17L20 21L25 17V25" stroke="#FFFFFF" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+                  {/* Isotype inside (Negro #000000 inside white background logo fallback) */}
+                  <path d="M15 25V17L20 21L25 17V25" stroke="#000000" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
               </div>
               <div>
@@ -109,10 +104,24 @@ export default function Footer({ onNavigateToSection }: FooterProps) {
             <span>© {year} MC Labs. Todos los derechos reservados.</span>
             <span>Un producto de MC Consultorías S.A.S. Nit: 901.XXX.XXX-X</span>
           </div>
-          <div className="flex items-center gap-1">
-            <span>Desarrollado con</span>
-            <Heart className="h-3 w-3 text-indigo-500 fill-indigo-500" />
-            <span>para los contadores de Colombia</span>
+          <div className="flex flex-col sm:flex-row items-center gap-1.5 sm:gap-3 text-center sm:text-right">
+            <div className="flex items-center gap-1">
+              <span>Desarrollado con</span>
+              <Heart className="h-3 w-3 text-indigo-500 fill-indigo-500" />
+              <span>para los contadores de Colombia</span>
+            </div>
+            <span className="hidden sm:inline text-slate-700">•</span>
+            <span>
+              Desarrollado por{" "}
+              <a 
+                href="https://angelzambrano.co" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="text-indigo-500 hover:underline font-bold"
+              >
+                angelzambrano.co
+              </a>
+            </span>
           </div>
         </div>
       </div>
